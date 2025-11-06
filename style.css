@@ -1,0 +1,75 @@
+body {
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    color: #fff;
+    font-family: 'Roboto Slab', serif;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    background: rgba(0, 0, 0, 0.7);
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    max-width: 500px;
+    width: 90%;
+    padding: 30px;
+}
+
+h1 {
+    color: #00ffcc;
+    text-shadow: 0 0 10px rgba(0, 255, 204, 0.5);
+    margin-bottom: 25px;
+    font-weight: 600;
+}
+
+#clock {
+    font-family: 'Orbitron', monospace;
+    font-size: 48px;
+    font-weight: 700;
+    color: #00ffcc;
+    text-shadow: 0 0 10px rgba(0, 255, 204, 0.7);
+}
+
+#date {
+    font-size: 20px;
+    color: #aaa;
+}
+
+.btn-alarm {
+    background-color: #00ffcc;
+    color: #111;
+    font-weight: 600;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.btn-alarm:hover {
+    background-color: #00bc7e;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0, 65, 44, 0.4);
+    color: rgb(53, 52, 52);
+}
+
+.btn-stop {
+    background-color:#ff2222 ;
+    color: #fff;
+}
+
+.btn-stop:hover {
+    background-color: #ff4444;
+}
+
+#alarmSetInfo {
+    display: none;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    padding: 15px;
+}
+
+#alarmDisplay {
+    color: #ff9900;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
